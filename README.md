@@ -167,6 +167,6 @@ Sistema de puntos basado en Fórmula F1:
 ✅Estable
 
 <h2>Autor🏎️🏁</h2>
-Desarrollado por Yenifer Uz [Visita mi perfil](https://linktr.ee/yen_hzu)
+Desarrollado por Yenifer Uz
 
     VB77 MODE 🚲 ☕
