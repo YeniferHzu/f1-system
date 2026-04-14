@@ -1,0 +1,257 @@
+/*BODY*/
+body {
+    background-color: #0d0d0d; /*Negro total*/
+    color: #ffffff;
+    font-family: 'Arial Black', Gadget, sans-serif; /*Letra fuerte*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+}
+
+/*TÍTULOS*/
+h1 {
+    color: #00ff9a; /* El verde neón de Bottas*/
+    text-transform: uppercase;
+    font-style: italic; /* Toque de velocidad*/
+    letter-spacing: -1px;
+    border-left: 8px solid #00ff9a;
+    padding-left: 15px;
+}
+
+/*FORMULARIO*/
+form {
+    background-color: #1a1a1a; /* Gris muy oscuro*/
+    padding: 35px;
+    border-radius: 0px; /* Estilo cuadrado y agresivo*/
+    border: 2px solid #333;
+    width: 100%;
+    max-width: 400px;
+    position: relative;
+}
+
+/* DETALLE DE ENCABEZADO DE FORMULARIO*/
+form::before {
+    content: "";
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    width: 50px;
+    height: 50px;
+    border-top: 5px solid #00ff9a;
+    border-right: 5px solid #00ff9a;
+}
+
+/*PÁRRAFAOS Y CELDAS DE FORMULARIO*/
+p, label {
+    color: #00ff9a;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+/*SELECT DE FORMULARIO E INPUTS*/
+select, input {
+    background-color: #000000;
+    border: 1px solid #00ff9a;
+    color: #ffffff;
+    padding: 12px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/*BOTONES*/
+button {
+    background-color: #00ff9a;
+    color: #000000;
+    border: none;
+    padding: 15px;
+    font-weight: 900;
+    width: 100%;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #ffffff;
+    transform: scale(1.02);
+}
+
+/*TABLAS*/
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+    th, td {
+        padding: 12px;
+        text-align: center;
+    }
+
+        th {
+        background-color: #00ff9a;
+        color: #000000; /*Color de texto para encabezados*/
+        }
+
+            tr:nth-child(even) {
+                background-color: #222;
+            }
+
+                /*Hover Efect Al pasar cursor sobre celdas de tabla*/
+                tr:hover {
+                    background-color: #333;
+                    cursor: pointer;
+                }
+
+/*EMOJIS*/
+.bottas-footer {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 15px;
+}
+
+    .emoji-anclado {
+        position: fixed;   /* Ancla los emojis a la pantalla*/
+        bottom: 20px;      /* Distancia desde abajo*/
+        right: 20px;       /* Distancia desde la derecha*/
+        font-size: 15px;   /* Tamaño de los emojis*/
+        background: rgba(26, 26, 26, 0.8); /* Un fondo oscuro semitransparente*/
+        padding: 10px 15px;
+        border-radius: 50px; /* Bordes redondeados tipo cápsula*/
+        border: 1px solid #00ff9a; /* El toque verde de Bottas*/
+        box-shadow: 0 0 15px rgba(0, 255, 154, 0.3);
+        z-index: 1000;     /* Para que siempre estén por encima de todo*/
+        cursor: default;
+        user-select: none; /* Para que no se seleccionen al copiar texto*/
+    }
+
+        /*Un poco de brillo*/
+        .emoji-anclado:hover {
+            transform: scale(1.1);
+            transition: 0.3s;
+            background: #00ff9a;
+        }
+
+            /*Link de los emojis*/
+            .link-bottas {
+                text-decoration: none; /* Quita el subrayado */
+                color: inherit;        /* Hereda el color blanco/verde del contenedor */
+                display: flex;         /* Ayuda a alinear emojis y texto */
+                align-items: center;
+                gap: 8px;              /* Espacio entre emojis y el texto */
+                font-size: 15px;
+            }
+
+/*MENÚ INDEX*/
+/*Contenedor para centrar los botones y el largo*/
+.contenedor {
+    width: 100%;
+    max-width: 450px; /*Ancho de la tarjeta*/
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /*Espacio entre botones*/
+}
+
+    /*Tarjeta sin icono*/
+    .boton-capsula-f1 {
+        display: flex;
+        justify-content: center; /* Centra el texto horizontalmente*/
+        align-items: center;     /*Centra el texto verticalmente*/
+        background-color: #00ff9a; /*Verde Bottas*/
+        border: 3px solid #000000;  /*Borde negro grueso*/
+        /* border-radius: 100px;       Forma de cápsula */
+        padding: 15px 30px;
+        text-decoration: none; /* Sin subrayado */
+        color: #000000; /* Texto negro */
+        font-family: 'Arial Black', sans-serif; /*Misma letra de títulos*/
+        font-size: 1.1rem;
+        text-transform: uppercase; /* Mayúsculas para estilo F1*/
+        box-shadow: 6px 6px 0px #000000; /*Sombra sólida de la imagen*/
+        transition: all 0.2s ease;
+    }
+
+        /*Efecto al pasar el mouse*/
+        .boton-capsula-f1:hover {
+            transform: translate(3px, 3px); /* Se "hunde" hacia la sombra */
+            box-shadow: 0px 0px 0px #000000; /* Desaparece la sombra */
+            background-color: #ffffff;      /* Cambia a blanco */
+            color: #000000;
+        }
+
+            /*Ajuste para que no interfiera con otros links*/
+            .boton-capsula-f1 span {
+                pointer-events: none; /* Asegura que el click sea en toda la cápsula */
+            }
+
+/*MENÚ*/
+/* Navbar principal*/
+.navbar-f1 {
+    width: 100%;
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    border-bottom: 3px solid #00ff9a; /*Línea verde Bottas */
+    position: sticky;
+    top: 0;
+    z-index: 2000;
+    box-sizing: border-box;
+}
+
+    .nav-logo {
+        color: #ffffff;
+        font-family: 'Arial Black', sans-serif;
+        font-size: 1.5rem;
+    }
+
+        .nav-logo span {
+            color: #00ff9a;
+        }
+
+            /* LINKS DEL MENÚ */
+            .nav-links {
+                display: flex;
+                gap: 25px;
+            }
+
+                .nav-links a {
+                    text-decoration: none;
+                    color: #ffffff;
+                    text-transform: uppercase;
+                    font-size: 0.9rem;
+                    font-weight: bold;
+                    transition: 0.3s;
+                    padding: 5px 10px;
+                }
+
+                    .nav-links a:hover {
+                        color: #00ff9a;
+                    }
+
+                        /* Ajuste para que el contenido no se pegue al menú */
+                        body {
+                            padding-top: 0; /* Quita el padding top previo si lo tiene*/
+                        }
+
+/*ALERTAS DE SUCCESS Y ERROR*/
+.alerta{
+   
+    padding: 15px;
+    font-family: 'Arial Black', sans-serif;
+    font-size: 0.8rem;
+    text-align: center;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    text-transform: uppercase;
+}
+
+    .alerta.error {
+       color: #fff;
+    }
